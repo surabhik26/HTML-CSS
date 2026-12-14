@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Store</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f1f5f9;
+        }
+
+        /* Navigation */
+
+        .navbar {
+            /* Write your flexbox CSS here */
+            display: flex;
+            background-color: #1e293b;
+            padding: 20px;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: white;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .nav-links {
+            display: flex;
+            /* Write your flexbox CSS here */
+            align-items: center;
+            gap: 10px;
+        }
+
+        .nav-item {
+            color: white;
+            padding: 10px 20px;
+            background-color: #334155;
+        }
+
+        /* Categories */
+
+        .categories {
+            /* Write your flexbox CSS here */
+            display: flex;
+            padding: 25px;
+            background-color: white;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+            align-items: baseline;
+        }
+
+        .category {
+            background-color: #dbeafe;
+            padding: 20px;
+            text-align: center;
+            flex: 1 1 150px;
+        }
+
+        /* Products */
+
+        .products {
+            /* Write your flexbox CSS here */
+            display: flex;
+            flex-wrap: wrap-reverse;
+            justify-content: center;
+            align-items: flex-start;
+            padding: 25px;
+            gap: 10px;
+        }
+
+        .product {
+            background-color: white;
+            padding: 25px;
+            text-align: center;
+            min-height: 250px;
+            flex-grow: 1;
+            flex-shrink: 2;
+            flex-basis: 200px;
+        }
+
+        .product:nth-child(2){
+            flex: 2 1 200px;
+            align-self: flex-end;
+        }
+
+        .product button {
+            background-color: #2563eb;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="navbar">
+
+        <div class="logo">ShopZone</div>
+
+        <div class="nav-links">
+            <div class="nav-item">Home</div>
+            <div class="nav-item">Products</div>
+            <div class="nav-item">Offers</div>
+            <div class="nav-item">Contact</div>
+        </div>
+
+    </div>
+
+    <h2>Shop by Category</h2>
+
+    <div class="categories">
+        <div class="category">Shoes</div>
+        <div class="category">Clothing</div>
+        <div class="category">Watches</div>
+        <div class="category">Accessories</div>
+        <div class="category">Electronics</div>
+    </div>
+
+    <h2>Featured Products</h2>
+
+    <div class="products">
+
+        <div class="product">
+            <h3>Running Shoes</h3>
+            <p>₹2,999</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="product">
+            <h3>Smart Watch</h3>
+            <p>₹4,999</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="product">
+            <h3>Headphones</h3>
+            <p>₹1,999</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="product">
+            <h3>Backpack</h3>
+            <p>₹1,499</p>
+            <button>Buy Now</button>
+        </div>
+
+    </div>
+
+    <script>
+    </script>
+</body>
+</html>

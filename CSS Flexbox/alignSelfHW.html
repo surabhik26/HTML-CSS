@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Team Alignment</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        .team {
+            /* Write your flexbox CSS here */
+            display: flex;
+            align-items: center;
+            height: 350px;
+            background-color: #e5e7eb;
+            padding: 15px;
+        }
+
+        .member {
+            width: 130px;
+            background-color: #0891b2;
+            color: white;
+            padding: 20px;
+            margin: 5px;
+            text-align: center;
+        }
+
+        .member-one {
+            align-self: auto;
+        }
+
+        .member-two {
+            /* Apply align-self */
+            align-self: flex-start;
+        }
+
+        .member-three {
+            /* Apply align-self */
+            align-self: flex-end;
+        }
+
+        .member-four {
+            /* Apply align-self */
+            align-self: stretch;
+        }
+
+        .member-five {
+            /* Apply align-self */
+            align-self: center;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Meet Our Team</h2>
+
+    <div class="team">
+        <div class="member">Alex</div>
+        <div class="member member-two">John</div>
+        <div class="member member-three">Sarah</div>
+        <div class="member member-four">David</div>
+        <div class="member member-five">Mike</div>
+    </div>
+
+    <script>
+    </script>
+</body>
+</html>

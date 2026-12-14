@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flex Basis</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        .plans {
+            display: flex;
+            background-color: #e5e7eb;
+            padding: 15px;
+            gap: 10px;
+            /* flex-direction: column; */
+        }
+
+        .plan {
+            background-color: #0f766e;
+            color: white;
+            padding: 25px;
+            text-align: center;
+            flex-grow: 1;
+            flex-shrink: 2;
+        }
+
+        .basic {
+            /* Apply flex-basis */
+            flex-basis: 150px;
+        }
+
+        .standard {
+            /* Apply flex-basis */
+            flex-basis: 250px;
+        }
+
+        .premium {
+            /* Apply flex-basis */
+            flex-basis: 350px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Choose Your Plan</h2>
+
+    <div class="plans">
+        <div class="plan basic">Basic</div>
+        <div class="plan standard">Standard</div>
+        <div class="plan premium">Premium</div>
+    </div>
+
+    <script>
+    </script>
+</body>
+</html>

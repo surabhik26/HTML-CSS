@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flex Shorthand</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        .layout {
+            display: flex;
+            gap: 15px;
+            background-color: #e5e7eb;
+            padding: 15px;
+        }
+
+        .column {
+            padding: 30px;
+            color: white;
+            text-align: center;
+            min-height: 200px;
+        }
+
+        .column-one {
+            background-color: #2563eb;
+            /* Apply flex shorthand */
+            /* flex: 1; */
+            flex: 1 1 200px;
+        }
+
+        .column-two {
+            background-color: #16a34a;
+            /* Apply flex shorthand */
+            /* flex: 2; */
+            flex: 0 0 250px;
+        }
+
+        .column-three {
+            background-color: #ea580c;
+            /* Apply flex shorthand */
+            flex: 1;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Content Layout</h2>
+
+    <div class="layout">
+        <div class="column column-one">Sidebar</div>
+        <div class="column column-two">Main Content</div>
+        <div class="column column-three">Advertisement</div>
+    </div>
+
+    <script>
+    </script>
+</body>
+</html>

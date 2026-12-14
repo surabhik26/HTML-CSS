@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Website Hero Section</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+
+        .hero {
+            /* Write your flexbox CSS here */
+            display: flex;
+            min-height: 500px;
+            background-color: #e0f2fe;
+            padding: 40px;
+            gap: 30px;
+            align-items: center;
+            justify-content: center;
+            /* flex-direction: column; */
+        }
+
+        .hero-content {
+            background-color: #2563eb;
+            color: white;
+            padding: 30px;
+            /* Apply flex sizing */
+            flex-basis: 200px;
+            flex-grow: 2;
+        }
+
+        .hero-image {
+            background-color: #94a3b8;
+            color: white;
+            padding: 30px;
+            min-height: 300px;
+            /* Apply flex sizing */
+            flex-basis: 150px;
+        }
+
+        button {
+            padding: 12px 25px;
+            background-color: white;
+            color: #2563eb;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="hero">
+
+        <div class="hero-content">
+            <h1>Discover Something New</h1>
+            <p>Explore our latest collection and find products that match your style.</p>
+            <button>Explore Now</button>
+        </div>
+
+        <div class="hero-image">
+            <h2>Image Placeholder</h2>
+        </div>
+
+    </div>
+
+    <script>
+    </script>
+</body>
+</html>
