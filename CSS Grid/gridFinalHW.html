@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Portfolio</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+
+        .portfolio {
+            /* Define the main grid layout */
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            grid-template-rows: 150px repeat(5, auto);
+            grid-template-areas: 
+            "header header"
+            "navigation navigation"
+            "intro intro"
+            "about skills"
+            "projects projects"
+            "footer footer"
+            ;
+            gap: 5px;
+        }
+
+        .header {
+            grid-area: header;
+            background-color: #263238;
+            color: white;
+            padding: 30px;
+        }
+
+        .navigation {
+            grid-area: navigation;
+            background-color: #455a64;
+            color: white;
+            padding: 20px;
+        }
+
+        .intro {
+            grid-area: intro;
+            background-color: #bbdefb;
+            padding: 35px;
+        }
+
+        .about {
+            grid-area: about;
+            background-color: #c8e6c9;
+            padding: 25px;
+        }
+
+        .projects {
+            grid-area: projects;
+            padding: 25px;
+        }
+
+        .skills {
+            grid-area: skills;
+            background-color: #ffe0b2;
+            padding: 25px;
+        }
+
+        .project-container {
+            /* Create a responsive project grid */
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            grid-template-rows: minmax(70px, auto);
+            gap: 5px;
+        }
+
+        .project {
+            background-color: white;
+            padding: 25px;
+            border: 1px solid #ccc;
+        }
+
+        .project-featured {
+            /* Apply grid item placement */
+            grid-column: 1/3;
+        }
+
+        .project-large {
+            /* Apply grid item placement */
+            grid-row: span 2;
+        }
+
+        .footer {
+            grid-area: footer;
+            background-color: #263238;
+            color: white;
+            padding: 25px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="portfolio">
+
+        <header class="header">
+            <h1>My Portfolio</h1>
+            <p>Frontend Developer</p>
+        </header>
+
+        <nav class="navigation">
+            Home | About | Projects | Skills | Contact
+        </nav>
+
+        <section class="intro">
+            <h2>Hello, I'm a Web Developer</h2>
+            <p>I create websites and web applications.</p>
+        </section>
+
+        <section class="about">
+            <h2>About Me</h2>
+            <p>Write a short introduction about yourself.</p>
+        </section>
+
+        <main class="projects">
+
+            <h2>My Projects</h2>
+
+            <div class="project-container">
+
+                <div class="project project-featured">
+                    <h3>Project 1</h3>
+                    <p>Featured project description.</p>
+                </div>
+
+                <div class="project project-large">
+                    <h3>Project 2</h3>
+                    <p>Project description.</p>
+                </div>
+
+                <div class="project">
+                    <h3>Project 3</h3>
+                    <p>Project description.</p>
+                </div>
+
+                <div class="project">
+                    <h3>Project 4</h3>
+                    <p>Project description.</p>
+                </div>
+
+                <div class="project">
+                    <h3>Project 5</h3>
+                    <p>Project description.</p>
+                </div>
+
+                <div class="project">
+                    <h3>Project 6</h3>
+                    <p>Project description.</p>
+                </div>
+
+            </div>
+
+        </main>
+
+        <aside class="skills">
+            <h2>My Skills</h2>
+            <p>HTML</p>
+            <p>CSS</p>
+            <p>JavaScript</p>
+            <p>React</p>
+        </aside>
+
+        <footer class="footer">
+            <p>Contact: developer@example.com</p>
+            <p>Copyright 2026</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>

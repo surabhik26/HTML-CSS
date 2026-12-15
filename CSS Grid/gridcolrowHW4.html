@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>E-commerce Homepage</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .store {
+            /* Define named grid areas and grid dimensions */
+            display: grid;
+            grid-template-columns: 2fr 100fx;
+            grid-template-rows: 100px repeat(4, auto);
+            grid-template-areas: 
+            "header header"
+            "navigation navigation"
+            "banner banner"
+            "products sidebar"
+            "footer footer"
+            ;
+            gap: 5px;
+        }
+
+        .header {
+            grid-area: header;
+            background-color: #263238;
+            color: white;
+            padding: 25px;
+        }
+
+        .navigation {
+            grid-area: navigation;
+            background-color: #455a64;
+            color: white;
+            padding: 20px;
+        }
+
+        .banner {
+            grid-area: banner;
+            background-color: #ffcc80;
+            padding: 35px;
+            text-align: center;
+        }
+
+        .sidebar {
+            grid-area: sidebar;
+            background-color: #eceff1;
+            padding: 25px;
+        }
+
+        .products {
+            grid-area: products;
+            padding: 25px;
+        }
+
+        .product-container {
+            /* Create a grid for product cards */
+            display: grid;
+            grid-template-columns: repeat(3,1fr);
+            gap: 5px;
+            
+        }
+
+        .product {
+            background-color: #e3f2fd;
+            padding: 25px;
+            text-align: center;
+        }
+
+        .footer {
+            grid-area: footer;
+            background-color: #263238;
+            color: white;
+            padding: 25px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="store">
+
+        <header class="header">
+            <h1>ShopZone</h1>
+        </header>
+
+        <nav class="navigation">
+            Home | Electronics | Fashion | Shoes | Contact
+        </nav>
+
+        <section class="banner">
+            <h2>Big Shopping Festival</h2>
+            <p>Discover amazing deals on your favorite products.</p>
+        </section>
+
+        <aside class="sidebar">
+            <h3>Categories</h3>
+            <p>Electronics</p>
+            <p>Fashion</p>
+            <p>Footwear</p>
+            <p>Accessories</p>
+        </aside>
+
+        <main class="products">
+
+            <h2>Popular Products</h2>
+
+            <div class="product-container">
+                <div class="product">Laptop</div>
+                <div class="product">Headphones</div>
+                <div class="product">Smartphone</div>
+                <div class="product">Watch</div>
+                <div class="product">Shoes</div>
+                <div class="product">Backpack</div>
+            </div>
+
+        </main>
+
+        <footer class="footer">
+            <p>ShopZone - All Rights Reserved</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>

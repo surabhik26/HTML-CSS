@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>News Website</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .news-layout {
+            /* Define grid-template-areas */
+            /* Define grid-template-columns */
+            /* Define grid-template-rows */
+            /* Add gap */
+            display: grid;
+            grid-template-columns: 3fr 1fr;
+            grid-template-rows: 120px;
+            grid-template-areas: 
+            "header header"
+            "navigation navigation"
+            "main sidebar"
+            "footer footer"
+            ;
+            gap: 5px;
+        }
+
+        .header {
+            grid-area: header;
+            background-color: #263238;
+            color: white;
+            padding: 25px;
+        }
+
+        .navigation {
+            grid-area: navigation;
+            background-color: #546e7a;
+            color: white;
+            padding: 20px;
+        }
+
+        .main-news {
+            grid-area: main;
+            background-color: #eceff1;
+            padding: 25px;
+        }
+
+        .sidebar {
+            grid-area: sidebar;
+            background-color: #cfd8dc;
+            padding: 25px;
+        }
+
+        .footer {
+            grid-area: footer;
+            background-color: #263238;
+            color: white;
+            padding: 25px;
+            grid-area: footer;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="news-layout">
+
+        <header class="header">
+            <h1>Daily News</h1>
+        </header>
+
+        <nav class="navigation">
+            Home | Politics | Sports | Technology | Entertainment
+        </nav>
+
+        <main class="main-news">
+            <h2>Top Headlines</h2>
+
+            <h3>Technology Is Changing the World</h3>
+            <p>Read the latest technology updates.</p>
+
+            <h3>New Developments in Sports</h3>
+            <p>Explore recent sports news.</p>
+
+            <h3>Education and Future Opportunities</h3>
+            <p>Latest updates from the education sector.</p>
+        </main>
+
+        <aside class="sidebar">
+            <h2>Trending News</h2>
+            <p>Trending Story 1</p>
+            <p>Trending Story 2</p>
+            <p>Trending Story 3</p>
+            <p>Trending Story 4</p>
+        </aside>
+
+        <footer class="footer">
+            <p>Daily News - All Rights Reserved</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>

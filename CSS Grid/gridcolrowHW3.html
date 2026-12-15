@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Photography Portfolio</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 30px;
+            font-family: Arial, sans-serif;
+            background-color: #eeeeee;
+        }
+
+        .portfolio {
+            /* Define different column and row sizes */
+            display: grid;
+            grid-template-columns: 2fr 150px 1fr;
+            grid-template-rows: 100px 2fr 300px;
+            gap: 5px;
+        }
+
+        .portfolio img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .portfolio-item {
+            background-color: #b0bec5;
+            overflow: hidden;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>My Photography Portfolio</h1>
+
+    <div class="portfolio">
+
+        <div class="portfolio-item">
+            <img src="https://picsum.photos/id/1015/500/400" alt="Nature">
+        </div>
+
+        <div class="portfolio-item">
+            <img src="https://picsum.photos/id/1016/500/400" alt="Mountain">
+        </div>
+
+        <div class="portfolio-item">
+            <img src="https://picsum.photos/id/1018/500/400" alt="Forest">
+        </div>
+
+        <div class="portfolio-item">
+            <img src="https://picsum.photos/id/1020/500/400" alt="Landscape">
+        </div>
+
+        <div class="portfolio-item">
+            <img src="https://picsum.photos/id/1024/500/400" alt="Animal">
+        </div>
+
+        <div class="portfolio-item">
+            <img src="https://picsum.photos/id/1025/500/400" alt="Dog">
+        </div>
+
+        <div class="portfolio-item">
+            <img src="https://picsum.photos/id/1035/500/400" alt="Travel">
+        </div>
+
+        <div class="portfolio-item">
+            <img src="https://picsum.photos/id/1039/500/400" alt="City">
+        </div>
+
+    </div>
+
+</body>
+</html>

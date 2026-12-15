@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Restaurant Menu</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 30px;
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+
+        h1, h2 {
+            text-align: center;
+        }
+
+        .menu-container {
+            /* Create a three-column grid */
+            display: grid;
+            grid-template-columns: 1fr 2fr 1fr;
+            gap: 5px;
+        }
+
+        .food-item {
+            background-color: white;
+            padding: 25px;
+            border: 1px solid #ccc;
+            text-align: center;
+        }
+
+        .special-container {
+            /* Create another grid with different column proportions */
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 5px;
+        }
+
+        .special-item {
+            background-color: #ffe0b2;
+            padding: 30px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Restaurant Menu</h1>
+
+    <h2>Main Menu</h2>
+
+    <div class="menu-container">
+        <div class="food-item">Pizza</div>
+        <div class="food-item">Burger</div>
+        <div class="food-item">Pasta</div>
+        <div class="food-item">Sandwich</div>
+        <div class="food-item">Noodles</div>
+        <div class="food-item">Fried Rice</div>
+        <div class="food-item">Momos</div>
+        <div class="food-item">Spring Rolls</div>
+        <div class="food-item">French Fries</div>
+    </div>
+
+    <h2>Special Dishes</h2>
+
+    <div class="special-container">
+        <div class="special-item">Special Pizza</div>
+        <div class="special-item">Special Burger</div>
+        <div class="special-item">Special Pasta</div>
+    </div>
+
+</body>
+</html>
