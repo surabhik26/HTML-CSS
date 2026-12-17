@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Section</title>
+
+    <style>
+        /* Write your CSS here */
+        .section-heading::before{
+            content: "************";
+            color: darkkhaki;
+        }
+        .section-heading::after{
+            content: "************";
+            display: inline-block;
+            color: darkkhaki;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+        }
+        .article-card h2::before{
+            content: "#";
+            color: coral;
+            background-color: beige;
+            padding: 5px;
+            margin: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <section class="blog-section">
+
+        <h1 class="section-heading">Latest Articles</h1>
+
+        <p>Explore our latest articles and tutorials.</p>
+
+        <div class="articles">
+
+            <article class="article-card">
+                <h2>Getting Started with HTML</h2>
+                <p>Learn the basics of building web pages.</p>
+            </article>
+
+            <article class="article-card">
+                <h2>Understanding CSS Layouts</h2>
+                <p>Explore different ways to structure web pages.</p>
+            </article>
+
+            <article class="article-card">
+                <h2>Introduction to JavaScript</h2>
+                <p>Understand how to make websites interactive.</p>
+            </article>
+
+        </div>
+
+    </section>
+
+</body>
+</html>

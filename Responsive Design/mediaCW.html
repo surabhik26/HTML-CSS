@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive Profile Card</title>
+
+    <!-- Add viewport meta tag here -->
+    <meta name="voewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #eeeeee;
+            padding: 30px;
+        }
+
+        .profile-card {
+            width: 450px;
+            margin: auto;
+            padding: 30px;
+            background-color: white;
+            text-align: center;
+            border-radius: 10px;
+        }
+
+        .profile-card img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+        }
+
+        .profile-card h2 {
+            font-size: 28px;
+        }
+
+        .profile-card p {
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        /* Write your media query here */
+        @media (max-width:600px){
+            .profile-card{
+                background-color: aquamarine;
+                width: 100%;
+                padding: 20px;
+            }
+            .profile-card h2{
+                font-size: 22px;
+            }
+            .profile-card p{
+                font-size: 14px;
+            }
+        }
+        @media (min-width:599px) {
+            .profile-card{
+                background-color: blueviolet;
+                width: 500px;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="profile-card">
+
+        <img src="https://picsum.photos/200" alt="Profile">
+
+        <h2>Rahul Sharma</h2>
+
+        <h3>Frontend Developer</h3>
+
+        <p>
+            I enjoy building websites and learning new technologies.
+            I am passionate about frontend development.
+        </p>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Profile</title>
+
+    <style>
+        /* Write your CSS here */
+        /* *{
+            box-sizing: border-box;
+        } */
+        .profile-card{
+            width: 800px;
+            /* padding: 20px; */
+            font-size: 20px;
+            text-align: center;
+        }
+        @media (max-width:768px){
+            .profile-card{
+                width: 90%;
+                padding: 15px;
+                font-size: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="profile-card">
+        <img src="https://placehold.co/150" alt="Profile">
+
+        <h1>Alex Johnson</h1>
+        <p class="role">Frontend Developer</p>
+
+        <p class="description">
+            I enjoy building websites and learning new technologies.
+        </p>
+
+        <div class="skills">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+        </div>
+
+        <button>Contact Me</button>
+    </div>
+
+</body>
+</html>
